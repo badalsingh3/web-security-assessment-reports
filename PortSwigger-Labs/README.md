@@ -15,7 +15,7 @@ The goal is to build a structured, methodology-driven portfolio of web applicati
 ```
 .
 └── sql-injection/
-    ├── README.md                  # Module summary, findings table, WSTG coverage
+    ├── sql-injection.md                  # Module summary, findings table, WSTG coverage
     ├── SQLI-NNN-short-description.md
     ├── evidence/
     │   └── sqli-labNN-*.png
