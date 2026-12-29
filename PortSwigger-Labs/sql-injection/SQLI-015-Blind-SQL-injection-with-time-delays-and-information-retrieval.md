@@ -48,11 +48,11 @@ Time-based extraction of this kind is the slowest of the techniques demonstrated
 
 ## Evidence
 
-![Figure 1: Request with a conditional pg_sleep delay confirming the existence of the users table, response delayed by approximately 10 seconds (session cookie redacted)](evidence/sqlilab15-table.png)
+![Figure 1: Request with a conditional pg_sleep delay confirming the existence of the users table, response delayed by approximately 10 seconds (session cookie redacted)](evidence/sqli-lab15-table.png)
 
 *Figure 1: Request with `TrackingId=...' || (SELECT CASE WHEN (1=1) THEN pg_sleep(10) ELSE pg_sleep(0) END FROM users LIMIT 1)--`, confirming the existence of the `users` table via an observed ~10-second delay. Session cookie redacted.*
 
-![Figure 2: Request with a conditional pg_sleep delay scoped to the administrator username, response delayed by approximately 10 seconds (session cookie redacted)](evidence/sqlilab15-username.png)
+![Figure 2: Request with a conditional pg_sleep delay scoped to the administrator username, response delayed by approximately 10 seconds (session cookie redacted)](evidence/sqli-lab15-username.png)
 
 *Figure 2: Request with `TrackingId=...' || (SELECT CASE WHEN (1=1) THEN pg_sleep(10) ELSE pg_sleep(0) END FROM users WHERE username='administrator')--`, confirming the existence of the `administrator` user via an observed ~10-second delay. Session cookie redacted.*
 
