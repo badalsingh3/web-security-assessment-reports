@@ -1,8 +1,8 @@
 # SQL Injection Assessment
 
-**Author:** Badal Singh
-**Environment:** PortSwigger Web Security Academy (intentionally vulnerable training environment)
-**Methodology:** OWASP Web Security Testing Guide (WSTG) v4.2. Findings are mapped to WSTG, CWE, and the OWASP Top 10 (2025).
+**Author:** Badal Singh <br>
+**Environment:** PortSwigger Web Security Academy (intentionally vulnerable training environment) <br>
+**Methodology:** OWASP Web Security Testing Guide (WSTG) v4.2. Findings are mapped to WSTG, CWE, and the OWASP Top 10 (2025). <br>
 
 Each lab is documented as one finding in its own file, named `SQLI-NNN-short-description.md`, with its screenshots in `evidence/`.
 
