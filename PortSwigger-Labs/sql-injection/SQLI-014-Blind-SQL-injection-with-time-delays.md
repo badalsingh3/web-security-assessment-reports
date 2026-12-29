@@ -38,7 +38,7 @@ Time-based blind injection is also typically the slowest of the techniques seen 
 
 ## Evidence
 
-![Figure 1: Request with an unconditional pg_sleep(10) payload appended to TrackingId, response returned after a 10-second delay with the lab marked Solved (session cookie redacted)](evidence/sqlilab14-exploit.png)
+![Figure 1: Request with an unconditional pg_sleep(10) payload appended to TrackingId, response returned after a 10-second delay with the lab marked Solved (session cookie redacted)](evidence/sqli-lab14-exploit.png)
 
 *Figure 1: Request with `TrackingId=h0Ex1ZCBEdGk0PJO'||pg_sleep(10)--`, confirming the time-based blind injection with an observed ~10-second response delay. The lab is marked Solved. Session cookie redacted.*
 
