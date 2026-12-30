@@ -1,6 +1,6 @@
 # Web Security Assessment Reports
 
-**Author:** Badal Singh
+**Author:** Badal Singh <br>
 **Type:** Personal VAPT / web and cloud security assessment portfolio
 
 ## About this repository
