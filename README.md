@@ -16,7 +16,7 @@ The goal is to demonstrate applied vulnerability assessment and penetration test
 └── PortSwigger-Labs/            # Web application findings — PortSwigger Web Security Academy
     ├── README.md                #   module index, by vulnerability class
     └── sql-injection/
-        ├── README.md            #   findings table, WSTG coverage
+        ├── sql-injection.md            #   findings table, WSTG coverage
         ├── SQLI-NNN-short-description.md
         └── evidence/
 ```
