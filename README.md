@@ -1,4 +1,4 @@
-# Web Security Assessment Reports
+# Security Assessment Reports
 
 **Author:** Badal Singh <br>
 **Type:** Personal VAPT / web and cloud security assessment portfolio
