@@ -38,7 +38,7 @@ Additional modules (access control, authentication, JWT) will be added as siblin
 
 | Module | Status | Labs completed | Findings | Summary |
 | ------ | ------ | --------------- | -------- | ------- |
-| [SQL Injection](sql-injection/README.md) | Complete | 16 / 18 (2 skipped — require Burp Collaborator, a paid feature, and are out of scope) | 16 | Critical: 1, High: 9, Medium: 6 |
+| [SQL Injection](sql-injection/sql-injection.md) | Complete | 16 / 18 (2 skipped — require Burp Collaborator, a paid feature, and are out of scope) | 16 | Critical: 1, High: 9, Medium: 6 |
 
 More modules (covering other vulnerability classes) will be added here as they are completed.
 
