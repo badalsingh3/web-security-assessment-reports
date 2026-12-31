@@ -1,7 +1,7 @@
 # Web Application Security Assessment Portfolio
 
-**Author:** Badal Singh
-**Environment:** PortSwigger Web Security Academy (intentionally vulnerable training environments)
+**Author:** Badal Singh <br>
+**Environment:** PortSwigger Web Security Academy (intentionally vulnerable training environments) <br>
 **Methodology:** OWASP Web Security Testing Guide (WSTG) v4.2. Findings are mapped to WSTG, CWE, and the OWASP Top 10 (2025).
 
 ## About this project
