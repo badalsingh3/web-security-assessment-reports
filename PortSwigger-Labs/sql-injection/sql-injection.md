@@ -30,11 +30,11 @@ This is a point-in-time assessment of an intentionally vulnerable training envir
 | SQLI-008 | SQL injection UNION attack — finding a column containing text | Medium | [SQLI-008-finding-text-column.md](SQLI-008-finding-text-column.md) |
 | SQLI-009 | SQL injection UNION attack — retrieving data from other tables | High | [SQLI-009-retrieving-data-from-other-tables.md](SQLI-009-retrieving-data-from-other-tables.md) |
 | SQLI-010 | SQL injection UNION attack — retrieving multiple values in a single column | High | [SQLI-010-multiple-values-single-column.md](SQLI-010-multiple-values-single-column.md) |
-| SQLI-011 | Blind SQL injection with conditional responses | High | [SQLI-011-blind-conditional-responses.md](SQLI-011-blind-conditional-responses.md) |
-| SQLI-012 | Blind SQL injection with conditional errors | High | [SQLI-012-blind-conditional-errors.md](SQLI-012-blind-conditional-errors.md) |
-| SQLI-013 | Visible error-based SQL injection | High | [SQLI-013-visible-error-based.md](SQLI-013-visible-error-based.md) |
-| SQLI-014 | Blind SQL injection with time delays | Medium | [SQLI-014-blind-time-delays.md](SQLI-014-blind-time-delays.md) |
-| SQLI-015 | Blind SQL injection with time delays and information retrieval | High | [SQLI-015-blind-time-delays-info-retrieval.md](SQLI-015-blind-time-delays-info-retrieval.md) |
+| SQLI-011 | Blind SQL injection with conditional responses | High | [SQLI-011-Blind-SQL-injection-with-conditional-responses.md](SQLI-011-Blind-SQL-injection-with-conditional-responses.md) |
+| SQLI-012 | Blind SQL injection with conditional errors | High | [SQLI-012-Blind-SQL-injection-with-conditional-errors.md](SQLI-012-Blind-SQL-injection-with-conditional-errors.md) |
+| SQLI-013 | Visible error-based SQL injection | High | [SQLI-013-visible-error-based-SQL-injection.md](SQLI-013-visible-error-based-SQL-injection.md) |
+| SQLI-014 | Blind SQL injection with time delays | Medium | [SQLI-014-Blind-SQL-injection-with-time-delays.md](SQLI-014-Blind-SQL-injection-with-time-delays.md) |
+| SQLI-015 | Blind SQL injection with time delays and information retrieval | High | [SQLI-015-Blind-SQL-injection-with-time-delays-and-information-retrieval.md](SQLI-015-Blind-SQL-injection-with-time-delays-and-information-retrieval.md) |
 | SQLI-016 | SQL injection with filter bypass via XML encoding | Critical | [SQLI-016-filter-bypass-xml-encoding.md](SQLI-016-filter-bypass-xml-encoding.md) |
 
 | Risk level | Count |
